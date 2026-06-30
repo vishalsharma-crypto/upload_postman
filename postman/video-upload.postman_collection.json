@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "Vibelets Video Upload",
+    "description": "Upload a single video with creative=true. For batch uploads from input/, run upload.py in the parent folder.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://dev-api.vibelets.ai"
+    },
+    {
+      "key": "token",
+      "value": "{{token}}"
+    }
+  ],
+  "item": [
+    {
+      "name": "Upload Video",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "creative",
+              "value": "true",
+              "type": "text"
+            },
+            {
+              "key": "files",
+              "type": "file",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/au-user-onboard-agent/v1/upload",
+          "host": ["{{baseUrl}}"],
+          "path": ["au-user-onboard-agent", "v1", "upload"]
+        },
+        "description": "Select a video file in the file field. Set token in a Postman environment variable named token."
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Upload inputs (large media files)
+input/
+input*/
+
+# Generated upload outputs
+output/
+output*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
